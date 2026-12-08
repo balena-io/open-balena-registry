@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update docker:29.10.1 Docker digest to ba3c464
+      hash: 84f3bf9702b2a730f23ea63e3bd22a19d510e83d
+      body: |
+        Update docker
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.2.7
+  title: ""
+  date: 2026-12-08T05:05:49.337Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v22.2.4
       hash: 96daedb97d871ca261b95fe964b3b03db80c4fba
       body: |
