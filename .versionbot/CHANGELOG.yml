@@ -1,4 +1,57 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v23
+      hash: caeefddac7d7c6e8a50c9140c2867ff4cc3bdcf8
+      body: |
+        Update balena/open-balena-base from 22.2.4 to 23.0.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Node.js to v26.15.0
+              hash: c4eb05240860acec31ccc6cefdca9f01a7a5c64b
+              body: |
+                Update node from 26.14.0 to 26.15.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: open-balena-base-23.0.1
+          title: ""
+          date: 2026-12-09T10:17:07.299Z
+        - commits:
+            - subject: Move s6-overlay user bundle to user-bundles.d
+              hash: 045228eea997bd30d3c3f2663e1ca3e29e4eec11
+              body: >
+                s6-overlay 3.2.3.2 deprecates bundles in s6-rc.d/user. If
+                s6-rc.d/user
+
+                exists, rc.init drops user-bundles.d from the compile, so a
+                derived
+
+                image that still uses s6-rc.d/user would silently lose the base
+
+                services. s6-init now exits with an error if s6-rc.d/user or
+                user2
+
+                exists. Derived images must move their entries to
+                user-bundles.d.
+              footer:
+                Change-type: major
+                change-type: major
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: open-balena-base-23.0.0
+          title: ""
+          date: 2026-12-08T16:04:31.820Z
+  version: 3.2.11
+  title: ""
+  date: 2026-12-09T10:50:49.646Z
+- commits:
     - subject: Update docker:29.10.1-dind Docker digest to 637dfe0
       hash: 9ca2844d4c041ffd80b8bba28d2a1c86da6b5152
       body: |
