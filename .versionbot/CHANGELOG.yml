@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update docker Docker tag to v29.10.2
+      hash: 3a357928de1ccc78804a1adec5212874bb8aff7f
+      body: |
+        Update docker from 29.10.1 to 29.10.2
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.2.12
+  title: ""
+  date: 2026-12-11T05:04:52.968Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v23
       hash: caeefddac7d7c6e8a50c9140c2867ff4cc3bdcf8
       body: |
